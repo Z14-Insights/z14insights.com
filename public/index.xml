@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Z14 Insights</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content on Z14 Insights</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 18 Jul 2026 15:05:31 -0400</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Contact</title>
+				<link>http://localhost:1313/contact/</link>
+				<pubDate>Sat, 18 Jul 2026 15:05:31 -0400</pubDate>
+				<guid>http://localhost:1313/contact/</guid>
+				<description>&lt;p&gt;Please send business inquiries to &lt;a href=&#34;mailto:engage@z14insights.com&#34; &gt;engage@z14insights.com&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>About</title>
+				<link>http://localhost:1313/about/</link>
+				<pubDate>Sat, 18 Jul 2026 15:04:27 -0400</pubDate>
+				<guid>http://localhost:1313/about/</guid>
+				<description>&lt;p&gt;Z14 Insights provides consultation services based on twenty years of full stack, cybersecurity-focused, product development experience. Whether you need help achieving a clean regulatory audit, hardening a CI/CD pipeline, or designing a disruptive product, Z14 Insights has the skill and perspective to deliver.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
