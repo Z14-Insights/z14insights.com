@@ -1,4 +1,4 @@
-baseURL = "https://z14-insights.com.github.io"
+baseURL = "https://z14-insights.com.github.io/z14insights.com"
 title = "Z14 Insights"
 theme = "hugo-coder"
 locale = "en"
