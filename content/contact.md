@@ -1,7 +1,10 @@
 +++
 date = '2026-07-18T15:05:31-04:00'
-draft = true
-title = 'Contact'
+draft = false 
+title = ''
 +++
 
-Please send business inquiries to <engage@z14insights.com>
+{{% center %}} Please send business inquiries to {{% /center %}}
+
+{{% center %}} <a href="mailto:engage@z14insights.com">engage@z14insights.com</a> {{% /center %}}
+
